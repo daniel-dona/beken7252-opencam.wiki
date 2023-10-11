@@ -1,4 +1,5 @@
 # A9_B / V1.3_220516
+
 PCB front side (chip)
 
 ![imagen](https://github.com/daniel-dona/beken7252-opencam/assets/23705091/35f81de0-7863-42b6-899b-d8e7043ee623)
@@ -38,6 +39,28 @@ Module pinout
 
 
 
-# JC_V9_V38 / 20230809DF
+# JC_V9_V3B / 20230809DF
 
-# TODO
+PCB front side (chip)
+
+![imagen](https://github.com/daniel-dona/beken7252-opencam/assets/23705091/47182799-f132-46e1-ac98-3174c4fa4163)
+
+PCB back side (camera module)
+
+![imagen](https://github.com/daniel-dona/beken7252-opencam/assets/23705091/09008981-fbae-4df2-9bf7-7f44ff3392db)
+
+# BMY_A9_V3A
+
+Pretty much the same PCB but the battery management is done by an external IC and not the BK7252.
+
+PCB front side (chip)
+
+![imagen](https://github.com/daniel-dona/beken7252-opencam/assets/23705091/d66e95cc-50c1-443c-b861-f90ee4c1f79b)
+
+PCB back side (camera module)
+
+![imagen](https://github.com/daniel-dona/beken7252-opencam/assets/23705091/a5317239-24c2-4c14-a930-c843f502c815)
+
+
+
+If you a camera with a BK7252 chip that is different to the documented ones, even if its not a "A9 camera", please open a ticket and attach pictures of both sides of the PCB.
