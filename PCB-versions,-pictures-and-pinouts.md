@@ -49,7 +49,7 @@ PCB back side (camera module)
 
 ![imagen](https://github.com/daniel-dona/beken7252-opencam/assets/23705091/09008981-fbae-4df2-9bf7-7f44ff3392db)
 
-# BMY_A9_V3A
+# BMY_A9_V3A / 20230627DF
 
 Pretty much the same PCB but the battery management is done by an external IC and not the BK7252.
 
