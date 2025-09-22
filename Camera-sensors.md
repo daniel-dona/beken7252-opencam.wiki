@@ -14,6 +14,13 @@ All the modules work using DVP interface, that mixes I2C for initialization and 
 ### GC0309
 
 ### GC0311
+Seems to be common on some A9 cameras based on Beken chip.
+Implementation references:
+* https://github.com/andr3jx/MTK6577/blob/095200ac563060d63991b084474fcda4808ab5d6/mediatek/custom/common/hal/imgsensor/gc0311_yuv/camera_sensor_para_gc0311_yuv.h
+* https://github.com/goldfish07/android_hardware_sprd/blob/0f09e5f536e562dcfdbc05a357510d4fbc141f3d/libcamera/scx15/sensor/sensor_gc0311.c
+* https://github.com/FOSSEE/FOSSEE-netbook-kernel-source/blob/4d0f5f9be09dcaa5d67640fbd92b9b02041a3ad5/drivers/media/video/wmt_v4l2/sensors/gc0311/gc0311.c
+* https://github.com/cherryding1/RDA8955_W17.44_IDH/blob/b2b6287e8fa9a9f49b679a357b49beb1c31d821c/soft/platform/edrv/camd/gc0311/src/drv_camera_gc0311.c
+
 
 ### GC0312
 
@@ -48,3 +55,4 @@ All the modules work using DVP interface, that mixes I2C for initialization and 
 ## VGA
 
 ### HI-704
+
