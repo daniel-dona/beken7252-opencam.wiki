@@ -13,8 +13,13 @@ Note: I2C addresses provided are not shifted.
 | :---------: |:--------:| :-----:|
 | GC0311   | `0x33` | `0xF0` register must read `0xBB` |
 | GC0328C  | `0x21` | `0xF0` register must read `0x9D` |
+| GC0329   | `0x31` | First we need to write `0x16` to register `0xFC`, then `0x00` register must read `0xC0` [1]|
+| GC2015   | `0x30` | `0x00` register must read `0x20`, `0x01` register must read `0x05` |
 | HI704    | `0x30` | `0x04` register must read `0x96` |
 | OV7670   | `0x21` | `0x1C` register must read `0x7F`, `0x1D` register must read `0xA2` |
+
+References:
+1. https://github.com/hardkernel/linux/blob/0e658067af67835a625e41e289effc4ee390d62f/drivers/amlogic/media/camera/common/cam_prober.c#L238
 
 [Work in progress]
 
