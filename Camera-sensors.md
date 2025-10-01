@@ -15,7 +15,7 @@ Note: I2C addresses provided are not shifted.
 | GC0308   | `0x21` | `0x00` register must read `0x9B` |
 | GC0310   | - | - |
 | GC0311   | `0x33` | `0xF0` register must read `0xBB` |
-| GC0312   | `0x21` |  |
+| GC0312   | `0x21` | `0xF0` register must read `0xB3` and `0xF1` register must read `0x10` |
 | GC0328C  | `0x21` | `0xF0` register must read `0x9D` |
 | GC0329   | `0x31` | First we need to write `0x16` to register `0xFC`, then `0x00` register must read `0xC0` [1]|
 | GC2015   | `0x30` | `0x00` register must read `0x20`, `0x01` register must read `0x05` |
@@ -48,6 +48,8 @@ Implementation references:
 
 
 ### GC0312
+
+https://max.book118.com/html/2023/1108/5120201032011004.shtm
 
 ### GC0328(C)
 
