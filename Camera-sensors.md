@@ -4,6 +4,21 @@ Beken SDK have some sensors implemented, but the code for the camera interface i
 
 All the modules work using DVP interface, that mixes I2C for initialization and control and a parallel interface for sending the pixel data. Each different sensor needs some initialization, mostly consisting on setting register values. 
 
+***
+# I2C settings summary
+
+Note: I2C addresses provided are not shifted.
+
+| Sensor name | I2C address | Identification method |
+| :---------: |:--------:| :-----:|
+| GC0311   | `0x33` | `0xF0` register must read `0xBB` |
+| GC0328C  | `0x21` | `0xF0` register must read `0x9D` |
+| HI704    | `0x30` | `0x04` register must read `0x96` |
+
+[Work in progress]
+
+***
+
 
 # GalaxyCore
 
@@ -55,4 +70,3 @@ Implementation references:
 ## VGA
 
 ### HI-704
-
