@@ -12,6 +12,7 @@ Note: I2C addresses provided are not shifted.
 | Sensor name | I2C address | Identification method |
 | :---------: |:--------:| :-----:|
 | GC0311   | `0x33` | `0xF0` register must read `0xBB` |
+| GC0312   | - | - |
 | GC0328C  | `0x21` | `0xF0` register must read `0x9D` |
 | GC0329   | `0x31` | First we need to write `0x16` to register `0xFC`, then `0x00` register must read `0xC0` [1]|
 | GC2015   | `0x30` | `0x00` register must read `0x20`, `0x01` register must read `0x05` |
