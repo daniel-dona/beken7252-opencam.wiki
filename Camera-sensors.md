@@ -14,6 +14,7 @@ Note: I2C addresses provided are not shifted.
 | GC0311   | `0x33` | `0xF0` register must read `0xBB` |
 | GC0328C  | `0x21` | `0xF0` register must read `0x9D` |
 | HI704    | `0x30` | `0x04` register must read `0x96` |
+| OV7670   | `0x21` | `0x1C` register must read `0x7F`, `0x1D` register must read `0xA2` |
 
 [Work in progress]
 
