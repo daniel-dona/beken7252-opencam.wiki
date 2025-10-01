@@ -11,8 +11,11 @@ Note: I2C addresses provided are not shifted.
 
 | Sensor name | I2C address | Identification method |
 | :---------: |:--------:| :-----:|
+| GC0307   | `0x21` | `0x00` register must read `0x99` |
+| GC0308   | `0x21` | `0x00` register must read `0x9B` |
+| GC0310   | - | - |
 | GC0311   | `0x33` | `0xF0` register must read `0xBB` |
-| GC0312   | - | - |
+| GC0312   | `0x21` |  |
 | GC0328C  | `0x21` | `0xF0` register must read `0x9D` |
 | GC0329   | `0x31` | First we need to write `0x16` to register `0xFC`, then `0x00` register must read `0xC0` [1]|
 | GC2015   | `0x30` | `0x00` register must read `0x20`, `0x01` register must read `0x05` |
@@ -21,8 +24,8 @@ Note: I2C addresses provided are not shifted.
 
 References:
 1. https://github.com/hardkernel/linux/blob/0e658067af67835a625e41e289effc4ee390d62f/drivers/amlogic/media/camera/common/cam_prober.c#L238
+2. https://github.com/TinkerBoard/debian_kernel/blob/8bb796b3eff3bc0fcc89406f9f83fd9a224b7526/drivers/soc/rockchip/rk_camera_sensor_info.h#L193 (addr are shifted)
 
-[Work in progress]
 
 ***
 
